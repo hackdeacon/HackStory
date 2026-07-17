@@ -139,7 +139,8 @@ export default defineConfig({
             { text: 'OpenClaw 部署教程', link: '/blog/tutorial/openclaw' },
             { text: '认识一下 Cloudflare', link: '/blog/tutorial/cloudflare' },
             { text: 'macOS 神级清理工具', link: '/blog/tutorial/mole' },
-            { text: 'Claude Code 配置体检', link: '/blog/tutorial/claude-health' }
+            { text: 'Claude Code 配置体检', link: '/blog/tutorial/claude-health' },
+            { text: 'Grok Build 保姆级食用指北', link: '/blog/tutorial/grok-build' }
           ]
         }
       ]
