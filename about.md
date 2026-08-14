@@ -24,7 +24,7 @@ const members = [
   //   ]
   // },
   {
-    avatar: 'https://pic.hackstory.cn/humation.webp',
+    avatar: 'https://rz.hackstory.cn/humation.webp',
     name: '天麟',
     title: 'Tim Ringo',
     links: [
@@ -44,7 +44,7 @@ const hackmates = [
     ]
   },
   {
-    avatar: 'https://pic.hackstory.cn/trae.png',
+    avatar: 'https://rz.hackstory.cn/trae.png',
     name: 'TRAE',
     title: 'The Real AI Engineer',
     links: [

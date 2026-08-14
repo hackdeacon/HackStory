@@ -10,7 +10,7 @@ hero:
   text: "皆为悦己而作"
   tagline: Design by hackdeacon
   image: 
-    src: 'https://img.hackdeacon.cn/file/hotlink-ok/hero.gif'
+    src: 'https://rz.hackdeacon.cn/hotlink-ok/hero.gif'
     alt: butterbear
   actions:
     - theme: brand
@@ -22,23 +22,23 @@ hero:
 
 features:
   - icon:
-      src: https://img.hackdeacon.cn/file/hotlink-ok/creating.gif
+      src: https://rz.hackdeacon.cn/hotlink-ok/creating.gif
     title: Creating 📸
     details: 创作<br>生活作品
   - icon:
-      src: https://img.hackdeacon.cn/file/hotlink-ok/building.gif
+      src: https://rz.hackdeacon.cn/hotlink-ok/building.gif
     title: Building 💻
     details: 项目<br>技术作品
   - icon:
-      src: https://img.hackdeacon.cn/file/hotlink-ok/thinking.gif
+      src: https://rz.hackdeacon.cn/hotlink-ok/thinking.gif
     title: Thinking 💭
     details: 观点<br>生活记录
   - icon:
-      src: https://img.hackdeacon.cn/file/hotlink-ok/learning.gif
+      src: https://rz.hackdeacon.cn/hotlink-ok/learning.gif
     title: Learning 📚
     details: 教程<br>技术笔记
 ---
 
 <!-- <p align="center">
-  <img src="https://img.hackdeacon.cn/file/hyzs-333.png" width="128" />
+  <img src="https://rz.hackdeacon.cn/hyzs-333.png" width="128" />
 </p> -->

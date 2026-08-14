@@ -12,19 +12,19 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', href: '/hackstory.webp' }],
     ['link', { rel: 'apple-touch-icon', href: '/hackstory.webp' }],
-    ['link', { rel: 'preconnect', href: 'https://img.hackdeacon.cn' }],
-    ['link', { rel: 'preconnect', href: 'https://pic.hackstory.cn' }],
-    ['link', { rel: 'dns-prefetch', href: 'https://img.hackdeacon.cn' }],
-    ['link', { rel: 'dns-prefetch', href: 'https://pic.hackstory.cn' }],
+    ['link', { rel: 'preconnect', href: 'https://rz.hackdeacon.cn' }],
+    ['link', { rel: 'preconnect', href: 'https://rz.hackstory.cn' }],
+    ['link', { rel: 'dns-prefetch', href: 'https://rz.hackdeacon.cn' }],
+    ['link', { rel: 'dns-prefetch', href: 'https://rz.hackstory.cn' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:site', content: '@hackdeacon' }],
     ['meta', { name: 'twitter:title', content: 'HackStory' }],
     ['meta', { name: 'twitter:description', content: '黑胶故事' }],
-    ['meta', { name: 'twitter:image', content: 'https://pic.hackstory.cn/hotlink-ok/hackstory-card.webp' }],
+    ['meta', { name: 'twitter:image', content: 'https://rz.hackstory.cn/hotlink-ok/hackstory-card.webp' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'HackStory' }],
     ['meta', { property: 'og:description', content: '黑胶故事' }],
-    ['meta', { property: 'og:image', content: 'https://pic.hackstory.cn/hotlink-ok/hackstory-card.webp' }]
+    ['meta', { property: 'og:image', content: 'https://rz.hackstory.cn/hotlink-ok/hackstory-card.webp' }]
   ],
   markdown: {
     image: {
