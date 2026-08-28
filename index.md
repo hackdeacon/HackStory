@@ -8,7 +8,7 @@ footer: false
 hero:
   name: "黑胶故事"
   text: "皆为悦己而作"
-  tagline: Design by hackdeacon
+  tagline: Designed by hackdeacon
   image: 
     src: 'https://rz.hackdeacon.cn/hotlink-ok/hero.gif'
     alt: butterbear

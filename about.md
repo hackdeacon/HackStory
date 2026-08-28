@@ -28,12 +28,25 @@ const members = [
     name: '天麟',
     title: 'Tim Ringo',
     links: [
-      { icon: 'github', link: 'https://github.com/hackdeacon' }
+      { icon: 'maildotru', link: 'mailto:hackdeacon@gmail.com' },
+      { icon: 'github', link: 'https://github.com/hackdeacon' },
+      { icon: 'x', link: 'https://twitter.com/hackdeacon' },
+      { icon: 'bilibili', link: 'https://twitter.com/hackdeacon' },
+      { icon: 'youtube', link: 'https://twitter.com/hackdeacon' },
     ]
   }
 ]
 
 const hackmates = [
+  {
+    avatar: 'https://www.github.com/hackdeacon.png',
+    name: 'hackdeacon',
+    title: 'Life, Work',
+    links: [
+      { icon: 'github', link: 'https://github.com/hackdeacon' },
+      // { icon: 'hexo', link: 'https://himicos.com' }
+    ]
+  },
   {
     avatar: 'https://www.github.com/himicoswilson.png',
     name: 'HimiCos',
@@ -43,19 +56,27 @@ const hackmates = [
       // { icon: 'hexo', link: 'https://himicos.com' }
     ]
   },
+  // {
+  //   avatar: 'https://rz.hackstory.cn/trae.png',
+  //   name: 'TRAE',
+  //   title: 'The Real AI Engineer',
+  //   links: [
+  //     { icon: 'trae', link: 'https://trae.ai/' }
+  //   ]
+  // },
   {
-    avatar: 'https://rz.hackstory.cn/trae.png',
-    name: 'TRAE',
-    title: 'The Real AI Engineer',
+    avatar: 'https://rz.hackstory.cn/opencode.webp',
+    name: 'OpenCode',
+    title: 'The open source coding agent',
     links: [
-      { icon: 'x', link: 'https://trae.ai/' }
+      { icon: 'opencode', link: 'https://opencode.ai/' }
     ]
   },
 ]
 
 const timeline = [
   {
-    avatar: 'https://bu.dusays.com/2025/05/19/682b187d17498.jpg',
+    avatar: 'https://rz.hackstory.cn/avatar/nRYOBtgo.webp',
     name: '龙湖区金英学校',
     title: '2013 - 2020',
     links: [
@@ -122,10 +143,9 @@ const acknowledgements = [
 
 ## 🧑🏻‍💻 Whoami
 
-- 独立开发者 💻
+- Vibe Coder 💻
 - 科技数码爱好者 📸
 - 自媒体内容创作者 📝
-- 计算机专业准毕业生 🎓
 
 ## ✨ Skills
 
@@ -136,9 +156,8 @@ const acknowledgements = [
 - **学习中** <Badge type="info" text="React" /> <Badge type="info" text="TypeScript" /> <Badge type="info" text="Rust" /> <Badge type="info" text="Swift" />
 
 ## 🌱 Exploring
-- 完善毕业设计 `基于大模型的智能招聘求职平台`
-- 找实习
-- 更新公众号
+- 职业规划
+- 攒钱
 
 ::: tip 个人主页
 [hackdeacon.cn](https://hackdeacon.cn)
@@ -164,18 +183,18 @@ const acknowledgements = [
 理想主义的探索者，追求内心的真实与世界的美好。  
 喜欢沉思、创作、表达自我，也乐于共情和倾听他人。
 
-![infp](https://img.hackdeacon.cn/file/mediator.svg)
+![infp](https://img.hackstory.cn/file/mediator.svg)
 :::
 
-## 💌 Links
+<!-- ## 💌 Links
 
 | Platform | Channel |
 | :---: | :--- |
 | 📧 Email | ringo@hackdeacon.cn |
 | 🐱 GitHub | [hackdeacon](https://github.com/hackdeacon) |
 | 🐦 Twitter | [@hackdeacon](https://x.com/hackdeacon) |
-| 📺 Bilibili | [黑衣执事X](https://space.bilibili.com/287107582) |
-| ▶️ YouTube | [@黑衣执事](https://www.youtube.com/@hackdeacon) |
+| 📺 Bilibili | [黑衣执事](https://space.bilibili.com/287107582) |
+| ▶️ YouTube | [@黑衣执事](https://www.youtube.com/@hackdeacon) | -->
 
 ---
 
@@ -187,15 +206,15 @@ const acknowledgements = [
 建立这个网站，是为了记录自己的学习过程、技术积累与成长轨迹。相比碎片化的社交平台，我更希望有一个结构清晰、内容可控的空间，长期沉淀对编程、创作和生活的思考。
 :::
 
-::: tip 📤 输出
+::: warning 📤 输出
 碎片内容可以刷完就忘，真正的成长需要反思与整理。建站是我对 **「输出倒逼输入」** 理念的践行，也是希望通过文字和作品，留下一些自己走过的痕迹，也许能对某个和我一样在探索路上的人，带来一点帮助。
 :::
 
-::: warning 📝 记录
+::: danger 📝 记录
 我是一个正在成长的学生，建这个站一方面是练手项目，另一方面是希望记录自己的学习过程。无论是代码笔记、踩过的坑，还是生活中的一些想法，我都希望能写下来，未来回头看看，也许就是成长的见证。
 :::
 
-::: danger 🫶 热爱 
+::: tip 🫶 热爱 
 在信息快速变化的时代，我一直想拥有一个属于自己的 **「数字栖息地」**。这个小破站既是我的博客，也是我作品的展示平台。它代表我的节奏、审美与思考，不依赖平台算法，不担心内容消失，只属于我自己。
 :::
 

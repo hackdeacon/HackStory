@@ -20,11 +20,11 @@ export default defineConfig({
     ['meta', { name: 'twitter:site', content: '@hackdeacon' }],
     ['meta', { name: 'twitter:title', content: 'HackStory' }],
     ['meta', { name: 'twitter:description', content: '黑胶故事' }],
-    ['meta', { name: 'twitter:image', content: 'https://rz.hackstory.cn/hotlink-ok/hackstory-card.webp' }],
+    ['meta', { name: 'twitter:image', content: 'https://rz.hackstory.cn/hotlink-ok/hackstory-x-card.png' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'HackStory' }],
     ['meta', { property: 'og:description', content: '黑胶故事' }],
-    ['meta', { property: 'og:image', content: 'https://rz.hackstory.cn/hotlink-ok/hackstory-card.webp' }]
+    ['meta', { property: 'og:image', content: 'https://rz.hackstory.cn/hotlink-ok/hackstory-x-card.png' }]
   ],
   markdown: {
     image: {
@@ -127,22 +127,22 @@ export default defineConfig({
             { text: '简介', link: '/blog/tutorial/' }
           ]
         },
-        {
-          text: '互联网技术',
-          collapsed: false,
-          items: [
-            { text: '搭建图床', link: '/blog/tutorial/imgbed' },
-            // { text: '让 Favicon 适配主题', link: '/blog/tutorial/favicon' },
-            // { text: '介绍一下 Apple Creator Studio', link: '/blog/tutorial/apple-creator-studio' },
-            { text: '搭建域名邮箱', link: '/blog/tutorial/email' },
-            { text: '配置谷歌云服务器', link: '/blog/tutorial/google-cloud' },
-            { text: 'OpenClaw 部署教程', link: '/blog/tutorial/openclaw' },
-            { text: '认识一下 Cloudflare', link: '/blog/tutorial/cloudflare' },
-            { text: 'macOS 神级清理工具', link: '/blog/tutorial/mole' },
-            { text: 'Claude Code 配置体检', link: '/blog/tutorial/claude-health' },
-            { text: 'Grok Build 保姆级食用指北', link: '/blog/tutorial/grok-build' }
-          ]
-        }
+        // {
+        //   text: '互联网技术',
+        //   collapsed: false,
+        //   items: [
+        //     { text: '搭建图床', link: '/blog/tutorial/imgbed' },
+        //     // { text: '让 Favicon 适配主题', link: '/blog/tutorial/favicon' },
+        //     // { text: '介绍一下 Apple Creator Studio', link: '/blog/tutorial/apple-creator-studio' },
+        //     { text: '搭建域名邮箱', link: '/blog/tutorial/email' },
+        //     { text: '配置谷歌云服务器', link: '/blog/tutorial/google-cloud' },
+        //     { text: 'OpenClaw 部署教程', link: '/blog/tutorial/openclaw' },
+        //     { text: '认识一下 Cloudflare', link: '/blog/tutorial/cloudflare' },
+        //     { text: 'macOS 神级清理工具', link: '/blog/tutorial/mole' },
+        //     { text: 'Claude Code 配置体检', link: '/blog/tutorial/claude-health' },
+        //     { text: 'Grok Build 保姆级食用指北', link: '/blog/tutorial/grok-build' }
+        //   ]
+        // }
       ]
     },
 
