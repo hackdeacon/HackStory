@@ -140,7 +140,8 @@ export default defineConfig({
         //     { text: '认识一下 Cloudflare', link: '/blog/tutorial/cloudflare' },
         //     { text: 'macOS 神级清理工具', link: '/blog/tutorial/mole' },
         //     { text: 'Claude Code 配置体检', link: '/blog/tutorial/claude-health' },
-        //     { text: 'Grok Build 保姆级食用指北', link: '/blog/tutorial/grok-build' }
+        //     { text: 'Grok Build 保姆级食用指北', link: '/blog/tutorial/grok-build' },
+        //     { text: ' iPhone Duo 界面交互设计理念', link: '/blog/tutorial/duo' }
         //   ]
         // }
       ]
