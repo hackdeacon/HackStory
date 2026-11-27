@@ -14,8 +14,8 @@ hero:
     alt: butterbear
   actions:
     - theme: brand
-      text: 开始探索
-      link: /blog/tutorial/
+      text: 贰零贰伍
+      link: /2025
     - theme: alt
       text: 作家
       link: /about
@@ -23,20 +23,20 @@ hero:
 features:
   - icon:
       src: https://rz.hackdeacon.cn/hotlink-ok/creating.gif
-    title: Creating 📸
-    details: 创作<br>生活作品
+    title: Vision 📸
+    details: 自我与认知
   - icon:
       src: https://rz.hackdeacon.cn/hotlink-ok/building.gif
-    title: Building 💻
-    details: 项目<br>技术作品
+    title: Relationships 💻
+    details: 人际与情感
   - icon:
       src: https://rz.hackdeacon.cn/hotlink-ok/thinking.gif
-    title: Thinking 💭
-    details: 观点<br>生活记录
+    title: Growth 💭
+    details: 成长与经历
   - icon:
       src: https://rz.hackdeacon.cn/hotlink-ok/learning.gif
-    title: Learning 📚
-    details: 教程<br>技术笔记
+    title: Lifestyle 📚
+    details: 兴趣与生活
 ---
 
 <!-- <p align="center">

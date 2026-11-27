@@ -28,11 +28,11 @@ const members = [
     name: '天麟',
     title: 'Tim Ringo',
     links: [
-      { icon: 'maildotru', link: 'mailto:hackdeacon@gmail.com' },
-      { icon: 'github', link: 'https://github.com/hackdeacon' },
-      { icon: 'x', link: 'https://twitter.com/hackdeacon' },
-      { icon: 'bilibili', link: 'https://twitter.com/hackdeacon' },
-      { icon: 'youtube', link: 'https://twitter.com/hackdeacon' },
+      // { icon: 'maildotru', link: 'mailto:hackdeacon@gmail.com' },
+      // { icon: 'github', link: 'https://github.com/hackdeacon' },
+      { icon: 'twitter', link: 'https://twitter.com/hackdeacon' },
+      // { icon: 'bilibili', link: 'https://twitter.com/hackdeacon' },
+      // { icon: 'youtube', link: 'https://twitter.com/hackdeacon' },
     ]
   }
 ]
@@ -64,14 +64,14 @@ const hackmates = [
   //     { icon: 'trae', link: 'https://trae.ai/' }
   //   ]
   // },
-  {
-    avatar: 'https://rz.hackstory.cn/opencode.webp',
-    name: 'OpenCode',
-    title: 'The open source coding agent',
-    links: [
-      { icon: 'opencode', link: 'https://opencode.ai/' }
-    ]
-  },
+  // {
+  //   avatar: 'https://rz.hackstory.cn/opencode.webp',
+  //   name: 'OpenCode',
+  //   title: 'The open source coding agent',
+  //   links: [
+  //     { icon: 'opencode', link: 'https://opencode.ai/' }
+  //   ]
+  // },
 ]
 
 const timeline = [
@@ -103,14 +103,6 @@ const timeline = [
 
 const acknowledgements = [
   {
-    avatar: 'https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_42c42ce18228eb0e3ea8f072d2b32625~c5_300x300.jpeg',
-    name: 'guigui',
-    title: 'Friends since 2017',
-    links: [
-      { icon: 'valorant', link: '/' }
-    ]
-  },
-  {
     avatar: 'https://www.github.com/himicoswilson.png',
     name: 'HimiCos',
     title: 'Friends since 2018',
@@ -118,22 +110,6 @@ const acknowledgements = [
       { icon: 'twitter', link: 'https://github.com/himicoswilson' }
     ]
   },
-  {
-    avatar: 'https://bu.dusays.com/2025/05/22/682e04a03b413.jpg',
-    name: 'OpenAI',
-    title: '2023',
-    links: [
-      { icon: 'openai', link: 'https://chatgpt.com' }
-    ]
-  },
-  {
-    avatar: 'https://bu.dusays.com/2025/05/19/682b1b2de306e.webp',
-    name: 'Grok',
-    title: '2025',
-    links: [
-      { icon: 'x', link: 'https://grok.com' }
-    ]
-  }
 ]
 </script>
 
