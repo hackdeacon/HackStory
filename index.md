@@ -14,8 +14,8 @@ hero:
     alt: butterbear
   actions:
     - theme: brand
-      text: 贰零贰伍
-      link: /2025
+      text: 贰零贰陆
+      link: /2026
     - theme: alt
       text: 作家
       link: /about
