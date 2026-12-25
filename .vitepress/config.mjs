@@ -50,7 +50,8 @@ export default defineConfig({
         text: 'Timeline',
         items: [
           { text: '2025', link: '/2025' },
-          { text: '2026', link: '/2026' }
+          { text: '2026', link: '/2026' },
+          { text: 'AI 2026', link: '/AI-2026' },
         ]
       },
       // { text: 'About', link: '/about' }
